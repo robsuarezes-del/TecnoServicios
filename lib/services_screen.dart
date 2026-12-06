@@ -81,9 +81,8 @@ class ServicesScreen extends StatelessWidget {
         padding: const EdgeInsets.all(16),
         children: [
           const SizedBox(height: 4),
-
           const Text(
-            'SUÁREZ NECK',
+            'SuarezNet',
             textAlign: TextAlign.center,
             style: TextStyle(
               fontSize: 25,
@@ -91,9 +90,7 @@ class ServicesScreen extends StatelessWidget {
               color: azul,
             ),
           ),
-
           const SizedBox(height: 8),
-
           const Text(
             'Soluciones tecnológicas para ti y tu negocio.',
             textAlign: TextAlign.center,
@@ -102,9 +99,7 @@ class ServicesScreen extends StatelessWidget {
               color: Colors.black54,
             ),
           ),
-
           const SizedBox(height: 20),
-
           const Text(
             'Selecciona el servicio que necesitas:',
             style: TextStyle(
@@ -113,9 +108,7 @@ class ServicesScreen extends StatelessWidget {
               color: azul,
             ),
           ),
-
           const SizedBox(height: 12),
-
           ...servicios.map((servicio) {
             return Card(
               margin: const EdgeInsets.only(bottom: 12),
@@ -149,9 +142,7 @@ class ServicesScreen extends StatelessWidget {
                           size: 28,
                         ),
                       ),
-
                       const SizedBox(width: 14),
-
                       Expanded(
                         child: Column(
                           crossAxisAlignment:
@@ -192,18 +183,15 @@ class ServicesScreen extends StatelessWidget {
               ),
             );
           }),
-
           const SizedBox(height: 12),
-
           const Text(
-            'Suárez Neck · Tu solución tecnológica comienza aquí.',
+            'SuarezNet · Tu solución tecnológica comienza aquí.',
             textAlign: TextAlign.center,
             style: TextStyle(
               fontSize: 12,
               color: azul,
             ),
           ),
-
           const SizedBox(height: 12),
         ],
       ),

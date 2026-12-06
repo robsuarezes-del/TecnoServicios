@@ -93,20 +93,24 @@ class HomeScreen extends StatelessWidget {
         foregroundColor: Colors.white,
         centerTitle: true,
         title: const Text(
-          'TecnoServicios',
-          style: TextStyle(fontWeight: FontWeight.bold),
+          'SuarezNet',
+          style: TextStyle(
+            fontWeight: FontWeight.bold,
+          ),
         ),
       ),
       body: Center(
         child: SingleChildScrollView(
           padding: const EdgeInsets.all(20),
           child: ConstrainedBox(
-            constraints: const BoxConstraints(maxWidth: 520),
+            constraints: const BoxConstraints(
+              maxWidth: 520,
+            ),
             child: Column(
               crossAxisAlignment: CrossAxisAlignment.stretch,
               children: [
                 Image.asset(
-                  'assets/c8e21b30-293a-4e81-9909-831a4211524b.png',
+                  'assets/suareznet.png',
                   height: 150,
                   fit: BoxFit.contain,
                   errorBuilder: (context, error, stackTrace) {
@@ -200,7 +204,8 @@ class HomeScreen extends StatelessWidget {
                   context: context,
                   icono: Icons.computer_outlined,
                   titulo: 'Nuestros servicios',
-                  descripcion: 'Conoce nuestros servicios tecnológicos.',
+                  descripcion:
+                      'Conoce nuestros servicios tecnológicos.',
                   accion: () {
                     Navigator.push(
                       context,

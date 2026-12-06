@@ -1,4 +1,5 @@
 
+
 import 'package:flutter/material.dart';
 
 class ContactScreen extends StatelessWidget {
@@ -50,8 +51,7 @@ class ContactScreen extends StatelessWidget {
                     const SizedBox(height: 10),
                     const Text(
                       'Si necesitas asistencia técnica, '
-                      'puedes consultar la información '
-                      'de contacto de nuestro equipo.',
+                      'puedes contactar con nuestro equipo.',
                       textAlign: TextAlign.center,
                       style: TextStyle(
                         color: Colors.black54,
@@ -66,9 +66,7 @@ class ContactScreen extends StatelessWidget {
                         color: azul,
                       ),
                       title: const Text('Teléfono'),
-                      subtitle: const Text(
-                        'Pendiente de configurar',
-                      ),
+                      subtitle: const Text('0993252265'),
                     ),
                     const Divider(),
                     ListTile(
@@ -78,7 +76,7 @@ class ContactScreen extends StatelessWidget {
                       ),
                       title: const Text('Correo electrónico'),
                       subtitle: const Text(
-                        'Pendiente de configurar',
+                        'eduarluna2020@gmail.com',
                       ),
                     ),
                     const Divider(),
@@ -89,7 +87,8 @@ class ContactScreen extends StatelessWidget {
                       ),
                       title: const Text('Horario de atención'),
                       subtitle: const Text(
-                        'Por definir',
+                        'Lunes a viernes: 08:00 - 17:00\n'
+                        'Sábados: 08:00 - 12:00',
                       ),
                     ),
                     const SizedBox(height: 20),

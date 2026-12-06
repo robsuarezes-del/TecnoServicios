@@ -43610,7 +43610,7 @@ ij(a,b){var s,r=null,q=b==null?r:J.di(b)
 if(q==null)q=""
 s=q.length===0?"No disponible":q
 return new A.bv(B.G1,A.cw(a+": "+s,r,r,r,B.Vz,r,r),r)},
-L(a){var s,r=this,q=null,p=r.gakF(),o=A.wA(A.c([A.au4(q,q,B.H6,q,q,p,q,q,"Actualizar lista")],t.p),B.M,q,B.l,B.XT)
+L(a){var s,r=this,q=null,p=r.gakF(),o=A.wA(A.c([A.au4(q,q,B.H6,q,q,p,q,q,"Actualizar lista")],t.p),B.M,q,B.l,B.XV)
 if(r.e)p=B.DH
 else if(J.wf(r.d))p=B.DG
 else{s=J.cy(r.d)
@@ -43640,7 +43640,7 @@ m=i.ij("Problema",h.h(0,"problema"))
 l=i.ij("Descripci\xf3n",h.h(0,"descripcion"))
 k=A.a0(g).i("aa<1,ht<C>>")
 g=A.a_(new A.aa(g,new A.ahp(),k),k.i("aw.E"))
-return A.wX(new A.bv(B.hb,A.ic(A.c([B.Pq,B.fo,p,o,n,m,l,B.fq,B.XO,B.fq,A.atL(B.HK,null,!1,g,new A.ahq(i,r,f),null,r,t.N)],t.p),B.bp,B.ac,B.bq),null),B.l,2,B.jR,new A.cb(q,B.p))},
+return A.wX(new A.bv(B.hb,A.ic(A.c([B.Pq,B.fo,p,o,n,m,l,B.fq,B.XP,B.fq,A.atL(B.HK,null,!1,g,new A.ahq(i,r,f),null,r,t.N)],t.p),B.bp,B.ac,B.bq),null),B.l,2,B.jR,new A.cb(q,B.p))},
 $S:303}
 A.ahp.prototype={
 $1(a){var s=null
@@ -43701,8 +43701,8 @@ ij(a,b){var s,r=null,q=b==null?r:J.di(b)
 if(q==null)q=""
 s=A.cw(a,r,r,r,B.Av,r,r)
 return new A.bv(B.jR,A.ic(A.c([s,B.A0,A.cw(q.length===0?"No disponible":q,r,r,r,B.Un,r,r)],t.p),B.bp,B.ac,B.bq),r)},
-L(a){var s=this,r=null,q=A.wA(r,B.M,r,B.l,B.XQ),p=A.er(18),o=A.aAT(r,B.dG,!1,r,!0,B.O,r,A.aSn(),s.d,r,r,r,r,r,2,B.HJ,B.at,!0,r,!0,r,!1,r,B.db,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,new A.aiX(s),r,!1,r,r,!1,r,!0,r,B.cO,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.b3,r,B.SE,r,r,r,r),n=s.e,m=n?r:s.gal4(),l=n?B.RR:B.Hk,k=t.p
-m=A.c([B.Hd,B.fo,B.XD,B.il,B.XV,B.lP,o,B.e0,A.fx(A.ayu(l,A.cw(n?"Consultando...":"Consultar solicitud",r,r,r,r,r,r),m,A.ayw(r,r,B.M,r,r,r,r,r,r,B.l,r,r,B.G2,r,r,r,r,r,r,r)),r,1/0)],k)
+L(a){var s=this,r=null,q=A.wA(r,B.M,r,B.l,B.XS),p=A.er(18),o=A.aAT(r,B.dG,!1,r,!0,B.O,r,A.aSn(),s.d,r,r,r,r,r,2,B.HJ,B.at,!0,r,!0,r,!1,r,B.db,r,r,r,r,r,r,r,r,1,r,r,!1,"\u2022",r,r,r,new A.aiX(s),r,!1,r,r,!1,r,!0,r,B.cO,r,r,r,r,r,r,r,r,r,r,r,r,!0,B.b3,r,B.SE,r,r,r,r),n=s.e,m=n?r:s.gal4(),l=n?B.RR:B.Hk,k=t.p
+m=A.c([B.Hd,B.fo,B.XD,B.il,B.XX,B.lP,o,B.e0,A.fx(A.ayu(l,A.cw(n?"Consultando...":"Consultar solicitud",r,r,r,r,r,r),m,A.ayw(r,r,B.M,r,r,r,r,r,r,B.l,r,r,B.G2,r,r,r,r,r,r,r)),r,1/0)],k)
 o=s.r
 if(o!=null)B.c.P(m,A.c([B.im,A.cw(o,r,r,r,B.Wg,B.aw,r)],k))
 o=s.f
@@ -43733,8 +43733,8 @@ A.aiX.prototype={
 $1(a){return this.a.u_()},
 $S:49}
 A.rz.prototype={
-L(a){var s=null,r=A.wA(s,B.M,s,B.l,B.XZ),q=A.er(18),p=A.auc(B.Hb,B.Y3,B.XX),o=A.auc(B.H5,B.XR,B.XP),n=A.auc(B.H4,B.XE,B.XG),m=A.aKP(s,s,s,s,s,s,s,s,s,B.M,s,s,B.o1,s,s,s,s,s,s,s)
-return A.AW(r,B.ds,A.hm(A.NQ(new A.dN(B.mQ,A.wX(new A.bv(B.o2,A.ic(A.c([B.H9,B.fo,B.XH,B.il,B.Y2,B.lP,B.h8,p,B.h8,o,B.h8,n,B.e0,A.fx(new A.LW(!0,new A.a_J(a),s,s,s,m,s,s,!1,s,!0,s,new A.SY(B.XM,B.H8,m,s,s),s),s,1/0)],t.p),B.aX,B.ac,B.bZ),s),B.l,2,s,new A.cb(q,B.p)),s),B.cO),s,s))}}
+L(a){var s=null,r=A.wA(s,B.M,s,B.l,B.Y_),q=A.er(18),p=A.auc(B.Hb,B.Y3,B.XY),o=A.auc(B.H5,B.XU,B.XQ),n=A.auc(B.H4,B.XE,B.XG),m=A.aKP(s,s,s,s,s,s,s,s,s,B.M,s,s,B.o1,s,s,s,s,s,s,s)
+return A.AW(r,B.ds,A.hm(A.NQ(new A.dN(B.mQ,A.wX(new A.bv(B.o2,A.ic(A.c([B.H9,B.fo,B.XH,B.il,B.Y2,B.lP,B.h8,p,B.h8,o,B.h8,n,B.e0,A.fx(new A.LW(!0,new A.a_J(a),s,s,s,m,s,s,!1,s,!0,s,new A.SY(B.XN,B.H8,m,s,s),s),s,1/0)],t.p),B.aX,B.ac,B.bZ),s),B.l,2,s,new A.cb(q,B.p)),s),B.cO),s,s))}}
 A.a_J.prototype={
 $0(){A.eM(this.a,!1).AI(null)},
 $S:0}
@@ -43742,8 +43742,8 @@ A.Ko.prototype={
 Vk(a,b,c,d,e,f){var s=null,r=A.er(16),q=A.er(16),p=e?B.M:B.nr,o=A.er(14),n=t.p
 return A.wX(A.KW(!1,q,!0,new A.bv(B.G9,A.pN(A.c([A.xl(A.a4J(d,e?B.l:B.M,s,27),B.G,new A.ec(p,s,s,o,s,s,B.bo),52,s,s,52),B.RO,A.a2G(A.ic(A.c([A.cw(f,s,s,s,B.As,s,s),B.RW,A.cw(c,s,s,s,B.Av,s,s)],n),B.bp,B.ac,B.bq)),B.Hj],n),B.aX,B.ac,B.bq,0),s),s,!0,s,s,s,s,s,s,s,s,a,s,s,s,s),B.l,2,s,new A.cb(r,B.p))},
 yN(a,b,c,d,e){return this.Vk(a,b,c,d,!1,e)},
-L(a){var s=this,r=null,q=A.wA(r,B.M,!0,B.l,B.Y_)
-return A.AW(q,B.ds,A.hm(A.NQ(new A.dN(B.BN,A.ic(A.c([new A.yG(A.aLM(r,r,new A.wF("assets/c8e21b30-293a-4e81-9909-831a4211524b.png",r,r),!1),new A.a4w(),150,B.BS,r),B.bH,B.Y1,B.il,B.Xw,B.RV,s.Vk(new A.a4x(a),a,"Cu\xe9ntanos qu\xe9 problema tienes.",B.oy,!0,"Solicitar soporte t\xe9cnico"),B.bH,s.yN(new A.a4y(a),a,"Revisa el estado de tu solicitud.",B.kD,"Consultar mi solicitud"),B.bH,s.yN(new A.a4z(a),a,"Encuentra informaci\xf3n de contacto.",B.oA,"Contactarnos"),B.bH,s.yN(new A.a4A(a),a,"Conoce nuestros servicios tecnol\xf3gicos.",B.oz,"Nuestros servicios"),B.bH,s.yN(new A.a4B(a),a,"Administra las solicitudes y sus estados.",B.GV,"Dashboard de administraci\xf3n"),B.e0,B.XL],t.p),B.cq,B.ac,B.bq),r),B.cO),r,r))}}
+L(a){var s=this,r=null,q=A.wA(r,B.M,!0,B.l,B.XL)
+return A.AW(q,B.ds,A.hm(A.NQ(new A.dN(B.BN,A.ic(A.c([new A.yG(A.aLM(r,r,new A.wF("assets/suareznet.png",r,r),!1),new A.a4w(),150,B.BS,r),B.bH,B.Y1,B.il,B.Xw,B.RV,s.Vk(new A.a4x(a),a,"Cu\xe9ntanos qu\xe9 problema tienes.",B.oy,!0,"Solicitar soporte t\xe9cnico"),B.bH,s.yN(new A.a4y(a),a,"Revisa el estado de tu solicitud.",B.kD,"Consultar mi solicitud"),B.bH,s.yN(new A.a4z(a),a,"Encuentra informaci\xf3n de contacto.",B.oA,"Contactarnos"),B.bH,s.yN(new A.a4A(a),a,"Conoce nuestros servicios tecnol\xf3gicos.",B.oz,"Nuestros servicios"),B.bH,s.yN(new A.a4B(a),a,"Administra las solicitudes y sus estados.",B.GV,"Dashboard de administraci\xf3n"),B.e0,B.XM],t.p),B.cq,B.ac,B.bq),r),B.cO),r,r))}}
 A.a4w.prototype={
 $3(a,b,c){return B.Hi},
 $S:311}
@@ -43791,10 +43791,10 @@ $S:328}
 A.u0.prototype={
 a4Z(a,b){var s=A.th(new A.aek(b),null,t.z)
 A.eM(a,!1).io(s)},
-L(a){var s=A.wA(null,B.M,!0,B.l,B.XB),r=A.c([B.A0,B.XS,B.fq,B.Y0,B.e0,B.Y4,B.bH],t.p)
+L(a){var s=A.wA(null,B.M,!0,B.l,B.XB),r=A.c([B.A0,B.XT,B.fq,B.Y0,B.e0,B.Y4,B.bH],t.p)
 B.c.P(r,new A.aa(B.Jc,new A.aem(this,a),t.aK))
 r.push(B.bH)
-r.push(B.XW)
+r.push(B.XR)
 r.push(B.bH)
 return A.AW(s,B.ds,A.azr(r,B.hb,null,!1))}}
 A.aek.prototype={
@@ -43903,14 +43903,14 @@ k=A.aAU(q.f,A.KY(!0,new A.eN(4,A.er(12),B.dj),p,p,p,p,p,p,!0,p,p,p,p,p,p,p,p,p,p
 i=q.x
 s=i?p:q.ga7Y()
 r=i?B.RS:B.Hf
-m=A.ic(A.c([B.He,B.bH,B.XC,B.fq,B.XU,B.RU,m,B.im,j,B.im,l,B.im,k,B.e0,A.ayu(r,A.cw(i?"Guardando solicitud...":"Enviar solicitud",p,p,p,p,p,p),s,A.ayw(p,p,B.M,p,p,p,p,p,p,B.l,p,B.RM,p,p,new A.cb(A.er(12),B.p),p,p,p,p,p)),B.bH,B.XA],t.p),B.cq,B.ac,B.bq)
+m=A.ic(A.c([B.He,B.bH,B.XC,B.fq,B.XW,B.RU,m,B.im,j,B.im,l,B.im,k,B.e0,A.ayu(r,A.cw(i?"Guardando solicitud...":"Enviar solicitud",p,p,p,p,p,p),s,A.ayw(p,p,B.M,p,p,p,p,p,p,B.l,p,B.RM,p,p,new A.cb(A.er(12),B.p),p,p,p,p,p)),B.bH,B.XA],t.p),B.cq,B.ac,B.bq)
 return A.AW(o,B.ds,A.hm(A.NQ(new A.dN(B.mQ,A.wX(new A.bv(B.Gb,new A.ys(m,B.fE,q.d),p),B.l,3,p,new A.cb(n,B.p)),p),B.cO),p,p))}}
 A.apI.prototype={
 $0(){this.a.x=!0},
 $S:0}
 A.apJ.prototype={
 $1(a){var s=this,r=null,q=t.p
-return new A.r4(B.Hl,B.XK,A.NQ(A.ic(A.c([B.XN,B.fo,B.Xz,B.fp,new A.Bc(s.a,B.As,r),B.RT,A.cw("Cliente: "+s.b,r,r,r,r,r,r),B.fp,A.cw("Servicio: "+s.c,r,r,r,r,r,r),B.fp,A.cw("Problema: "+s.d,r,r,r,r,r,r),B.fp,A.cw("Descripci\xf3n: "+s.e,r,r,r,r,r,r),B.il,B.Xy,B.bH,B.XI],q),B.bp,B.ac,B.bZ),r),A.c([new A.JY(new A.apH(a),r,r,r,r,B.G,r,!1,r,!0,r,B.Y6,r)],q),r)},
+return new A.r4(B.Hl,B.XK,A.NQ(A.ic(A.c([B.XO,B.fo,B.Xz,B.fp,new A.Bc(s.a,B.As,r),B.RT,A.cw("Cliente: "+s.b,r,r,r,r,r,r),B.fp,A.cw("Servicio: "+s.c,r,r,r,r,r,r),B.fp,A.cw("Problema: "+s.d,r,r,r,r,r,r),B.fp,A.cw("Descripci\xf3n: "+s.e,r,r,r,r,r,r),B.il,B.Xy,B.bH,B.XI],q),B.bp,B.ac,B.bZ),r),A.c([new A.JY(new A.apH(a),r,r,r,r,B.G,r,!1,r,!0,r,B.Y6,r)],q),r)},
 $S:332}
 A.apH.prototype={
 $0(){A.eM(this.a,!1).ec()},
@@ -94218,8 +94218,8 @@ B.XF=new A.bw("No se pudo guardar la solicitud. Int\xe9ntalo de nuevo.",null,nul
 B.S5=new A.l4(B.XF,null,null,null,null,null,null,null,null,null,null,null,null,B.h9,!1,null,null,null,B.O,null)
 B.Xv=new A.bw("No se pudieron cargar las solicitudes.",null,null,null,null,null,null,null,null)
 B.S6=new A.l4(B.Xv,null,null,null,null,null,null,null,null,null,null,null,null,B.h9,!1,null,null,null,B.O,null)
-B.XY=new A.bw("No se pudo actualizar el estado.",null,null,null,null,null,null,null,null)
-B.S7=new A.l4(B.XY,null,null,null,null,null,null,null,null,null,null,null,null,B.h9,!1,null,null,null,B.O,null)
+B.XZ=new A.bw("No se pudo actualizar el estado.",null,null,null,null,null,null,null,null)
+B.S7=new A.l4(B.XZ,null,null,null,null,null,null,null,null,null,null,null,null,B.h9,!1,null,null,null,B.O,null)
 B.A3=new A.BF(0,"permissive")
 B.S8=new A.BF(1,"normal")
 B.S9=new A.BF(2,"forced")
@@ -94628,27 +94628,27 @@ B.XI=new A.bw("Guarda tu n\xfamero de referencia para consultar la solicitud m\x
 B.WK=new A.k(!0,B.M,null,null,null,null,20,B.b9,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.XJ=new A.bw("Solicitud encontrada",null,B.WK,null,null,null,null,null,null)
 B.XK=new A.bw("\xa1Solicitud registrada!",null,null,B.aw,null,null,null,null,null)
+B.XL=new A.bw("SuarezNet",null,B.ft,null,null,null,null,null,null)
 B.GA=new A.K8(1,"italic")
 B.Wh=new A.k(!0,B.M,null,null,null,null,13,null,B.GA,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.XL=new A.bw("Tu soluci\xf3n tecnol\xf3gica comienza aqu\xed.",null,B.Wh,B.aw,null,null,null,null,null)
-B.XM=new A.bw("Volver al inicio",null,null,null,null,null,null,null,null)
-B.XN=new A.bw("Tu solicitud se ha guardado correctamente.",null,null,null,null,null,null,null,null)
-B.XO=new A.bw("Estado de la solicitud",null,B.At,null,null,null,null,null,null)
-B.XP=new A.bw("Correo electr\xf3nico",null,null,null,null,null,null,null,null)
-B.XQ=new A.bw("Consultar mi solicitud",null,null,null,null,null,null,null,null)
-B.XR=new A.bw("eduarluna2020@gmail.com",null,null,null,null,null,null,null,null)
-B.VT=new A.k(!0,B.M,null,null,null,null,25,B.b9,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.XS=new A.bw("SU\xc1REZ NECK",null,B.VT,B.aw,null,null,null,null,null)
-B.XT=new A.bw("Dashboard de administraci\xf3n",null,null,null,null,null,null,null,null)
-B.UY=new A.k(!0,B.J,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.XU=new A.bw("Cu\xe9ntanos qu\xe9 servicio necesitas y te ayudaremos.",null,B.UY,B.aw,null,null,null,null,null)
-B.Ay=new A.k(!0,B.J,null,null,null,null,null,null,null,null,null,null,1.5,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.XV=new A.bw("Introduce el n\xfamero de tu solicitud para consultar su informaci\xf3n.",null,B.Ay,B.aw,null,null,null,null,null)
+B.XM=new A.bw("Tu soluci\xf3n tecnol\xf3gica comienza aqu\xed.",null,B.Wh,B.aw,null,null,null,null,null)
+B.XN=new A.bw("Volver al inicio",null,null,null,null,null,null,null,null)
+B.XO=new A.bw("Tu solicitud se ha guardado correctamente.",null,null,null,null,null,null,null,null)
+B.XP=new A.bw("Estado de la solicitud",null,B.At,null,null,null,null,null,null)
+B.XQ=new A.bw("Correo electr\xf3nico",null,null,null,null,null,null,null,null)
 B.T6=new A.k(!0,B.M,null,null,null,null,12,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
-B.XW=new A.bw("Su\xe1rez Neck \xb7 Tu soluci\xf3n tecnol\xf3gica comienza aqu\xed.",null,B.T6,B.aw,null,null,null,null,null)
-B.XX=new A.bw("Tel\xe9fono",null,null,null,null,null,null,null,null)
-B.XZ=new A.bw("Contactarnos",null,null,null,null,null,null,null,null)
-B.Y_=new A.bw("TecnoServicios",null,B.ft,null,null,null,null,null,null)
+B.XR=new A.bw("SuarezNet \xb7 Tu soluci\xf3n tecnol\xf3gica comienza aqu\xed.",null,B.T6,B.aw,null,null,null,null,null)
+B.XS=new A.bw("Consultar mi solicitud",null,null,null,null,null,null,null,null)
+B.VT=new A.k(!0,B.M,null,null,null,null,25,B.b9,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.XT=new A.bw("SuarezNet",null,B.VT,B.aw,null,null,null,null,null)
+B.XU=new A.bw("eduarluna2020@gmail.com",null,null,null,null,null,null,null,null)
+B.XV=new A.bw("Dashboard de administraci\xf3n",null,null,null,null,null,null,null,null)
+B.UY=new A.k(!0,B.J,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.XW=new A.bw("Cu\xe9ntanos qu\xe9 servicio necesitas y te ayudaremos.",null,B.UY,B.aw,null,null,null,null,null)
+B.Ay=new A.k(!0,B.J,null,null,null,null,null,null,null,null,null,null,1.5,null,null,null,null,null,null,null,null,null,null,null,null,null)
+B.XX=new A.bw("Introduce el n\xfamero de tu solicitud para consultar su informaci\xf3n.",null,B.Ay,B.aw,null,null,null,null,null)
+B.XY=new A.bw("Tel\xe9fono",null,null,null,null,null,null,null,null)
+B.Y_=new A.bw("Contactarnos",null,null,null,null,null,null,null,null)
 B.Vo=new A.k(!0,B.J,null,null,null,null,14,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
 B.Y0=new A.bw("Soluciones tecnol\xf3gicas para ti y tu negocio.",null,B.Vo,B.aw,null,null,null,null,null)
 B.WJ=new A.k(!0,B.M,null,null,null,null,30,B.b9,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null,null)
