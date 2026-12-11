@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'request_storage.dart';
 
 class AdminDashboardScreen extends StatefulWidget {
@@ -227,7 +227,7 @@ class _AdminDashboardScreenState
                               ),
                               const SizedBox(height: 8),
                               DropdownButtonFormField<String>(
-                                value: estadoValido,
+                                initialValue: estadoValido,
                                 decoration:
                                     const InputDecoration(
                                   border:
