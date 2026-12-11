@@ -1,30 +1,32 @@
-// This is a basic Flutter widget test.
-//
-// To perform an interaction with a widget in your test, use the WidgetTester
-// utility in the flutter_test package. For example, you can send tap and scroll
-// gestures. You can also use WidgetTester to find child widgets in the widget
-// tree, read text, and verify that the values of widget properties are correct.
-
-import 'package:flutter_test/flutter_test.dart';
-import 'package:material_ui/material_ui.dart';
-
+import 'package:app_ecotec/consult_request_screen.dart';
 import 'package:app_ecotec/main.dart';
+import 'package:flutter_test/flutter_test.dart';
 
 void main() {
-  testWidgets('Counter increments smoke test', (WidgetTester tester) async {
-    // Build our app and trigger a frame.
+  testWidgets('El inicio presenta el menu de SuarezNet', (tester) async {
     await tester.pumpWidget(const MyApp());
+    await tester.pumpAndSettle();
 
-    // Verify that our counter starts at 0.
-    expect(find.text('0'), findsOneWidget);
-    expect(find.text('1'), findsNothing);
+    expect(find.text('SuarezNet'), findsOneWidget);
+    expect(find.text('Solicitar soporte técnico'), findsOneWidget);
+    expect(find.text('Consultar mi solicitud'), findsOneWidget);
+  });
 
-    // Tap the '+' icon and trigger a frame.
-    await tester.tap(find.byIcon(Icons.add));
-    await tester.pump();
+  testWidgets('La consulta requiere un numero de solicitud', (tester) async {
+    await tester.pumpWidget(const MyApp());
+    await tester.pumpAndSettle();
 
-    // Verify that our counter has incremented.
-    expect(find.text('0'), findsNothing);
-    expect(find.text('1'), findsOneWidget);
+    final acceso = find.text('Consultar mi solicitud');
+    await tester.ensureVisible(acceso);
+    await tester.tap(acceso);
+    await tester.pumpAndSettle();
+
+    expect(find.byType(ConsultRequestScreen), findsOneWidget);
+    final consultar = find.text('Consultar solicitud');
+    await tester.ensureVisible(consultar);
+    await tester.tap(consultar);
+    await tester.pumpAndSettle();
+
+    expect(find.text('Ingresa el número de tu solicitud.'), findsOneWidget);
   });
 }
