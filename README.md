@@ -1,4 +1,4 @@
-SuarezNet — Aplicación móvil de soporte técnico
+# SuarezNet — Aplicación móvil de soporte técnico
 ![Logotipo de SuarezNet](assets/c8e21b30-293a-4e81-9909-831a4211524b.png)
 Soluciones tecnológicas para ti y tu negocio.
 SuarezNet es una aplicación desarrollada con Flutter y Dart para registrar solicitudes de soporte técnico, consultar su referencia y dar seguimiento al estado de atención.
