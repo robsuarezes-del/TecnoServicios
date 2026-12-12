@@ -8,14 +8,11 @@ Datos académicos
 Autor: Robinson Eduardo Suárez Luna
 Asignatura: Programación para Dispositivos Móviles (Programación
 IV)
-
-**Institución:** Universidad ECOTEC  
-
-**Docente:** Gregorio Cruz  
-**Repositorio:** [TecnoServicios en GitHub](https://github.com/robsuarezes-del/TecnoServicios)
-
+Institución: Universidad ECOTEC
+Docente: Gregorio Cruz
+Repositorio: TecnoServicios en
+GitHub
 Versión indicada en la documentación: `v1.0.0`
-
 1. Descripción del proyecto
 La aplicación organiza el registro y seguimiento de solicitudes de
 soporte técnico. Permite registrar una incidencia, consultar su
@@ -274,4 +271,3 @@ no representan solicitudes reales de atención al cliente.
 La aplicación no debe presentarse como un sistema de producción
 conectado a una plataforma real sin implementar un backend, controles de
 seguridad, autenticación y almacenamiento apropiados.
-Proyecto académico desarrollado con fines de aprendizaje. La API JSONPlaceholder proporciona datos de demostración; por tanto, esos datos no representan solicitudes reales de atención al cliente. La aplicación no debe presentarse como un sistema de producción conectado a una plataforma real sin implementar un backend, controles de seguridad, autenticación y almacenamiento apropiados.
