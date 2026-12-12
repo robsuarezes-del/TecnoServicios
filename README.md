@@ -8,11 +8,14 @@ Datos académicos
 Autor: Robinson Eduardo Suárez Luna
 Asignatura: Programación para Dispositivos Móviles (Programación
 IV)
-Institución: Universidad ECOTEC
-Docente: Gregorio Cruz
-Repositorio: TecnoServicios en
-GitHub
+
+**Institución:** Universidad ECOTEC  
+
+**Docente:** Gregorio Cruz  
+**Repositorio:** [TecnoServicios en GitHub](https://github.com/robsuarezes-del/TecnoServicios)
+
 Versión indicada en la documentación: `v1.0.0`
+
 1. Descripción del proyecto
 La aplicación organiza el registro y seguimiento de solicitudes de
 soporte técnico. Permite registrar una incidencia, consultar su
