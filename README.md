@@ -1,70 +1,48 @@
-# SuarezNet — Aplicación de soporte técnico
+SuarezNet — Aplicación móvil de soporte técnico
+![Logotipo de SuarezNet](assets/suareznet.png)
+Soluciones tecnológicas para ti y tu negocio.
+SuarezNet es una aplicación desarrollada con Flutter y Dart para registrar solicitudes de soporte técnico, consultar su referencia y dar seguimiento al estado de atención.
 
-## 1. Descripción del proyecto
-
-SuarezNet es una aplicación móvil desarrollada con Flutter y Dart para gestionar solicitudes de soporte técnico. Su objetivo es facilitar el registro, la consulta y el seguimiento de incidencias relacionadas con equipos informáticos, redes e internet, cámaras de seguridad, impresoras y sistemas.
-
-La aplicación permite registrar una solicitud, generar un número de referencia, consultar su estado y administrar las solicitudes registradas.
-
-## 2. Objetivo general
-
-Desarrollar una aplicación con Flutter que permita gestionar solicitudes de soporte técnico mediante una interfaz sencilla, navegación entre pantallas, consumo de una API REST, validación de formularios y almacenamiento local de información.
-
-## 3. Tecnologías utilizadas
-
-- **Flutter:** framework para el desarrollo de la aplicación.
-- **Dart:** lenguaje de programación.
-- **Git:** sistema de control de versiones.
-- **GitHub:** alojamiento del código fuente y gestión de cambios.
-- **HTTP:** consumo de servicios web mediante solicitudes HTTP.
-- **JSONPlaceholder:** API REST de prueba utilizada para demostrar la obtención de datos.
-- **SharedPreferences:** almacenamiento local de las solicitudes registradas.
-- **Material Design:** componentes visuales para la interfaz.
-
-## 4. Funcionalidades principales
-
-### 4.1. Pantalla principal
-
-Presenta el menú de navegación de SuarezNet y permite acceder a las diferentes funcionalidades de la aplicación.
-
-### 4.2. Registro de solicitudes
-
-Permite registrar una solicitud de soporte técnico mediante un formulario. El usuario puede introducir su nombre, seleccionar el servicio, indicar el tipo de problema y escribir una descripción de la incidencia.
-
-Al enviar el formulario, la aplicación guarda la solicitud, genera un número de referencia y muestra una confirmación del registro.
-
-### 4.3. Consulta de solicitudes
-
-Permite buscar una solicitud mediante su número de referencia y consultar la información registrada y su estado actual.
-
-### 4.4. Contacto
-
-Presenta los datos de contacto y el horario de atención para facilitar la comunicación con el servicio de soporte.
-
-### 4.5. Catálogo de servicios
-
-Muestra las categorías de servicios disponibles, como mantenimiento de ordenadores, redes e internet, cámaras de seguridad, impresoras, programas y sistemas, y soporte técnico general.
-
-### 4.6. Panel de administración
-
-Permite visualizar las solicitudes guardadas localmente y actualizar su estado entre las opciones disponibles:
-
-- Pendiente.
-- En proceso.
-- Resuelta.
-
-### 4.7. Consulta de datos mediante una API REST
-
-La aplicación incluye una pantalla para obtener información de una API externa mediante el paquete `http`. Los resultados se presentan en una lista dinámica.
-
-La integración contempla estados de carga, mensajes de error y la posibilidad de volver a intentar la consulta.
-
-**Nota:** los datos obtenidos de JSONPlaceholder son datos de demostración y no representan solicitudes reales de clientes.
-
-## 5. Organización del código
-
-El proyecto utiliza una estructura organizada por responsabilidades:
-
+Autor: Robinson Eduardo Suárez Luna  
+Asignatura: Programación para Dispositivos Móviles (Programación IV)  
+Institución: Universidad ECOTEC  
+Docente: Gregorio Cruz  
+Repositorio: https://github.com/robsuarezes-del/TecnoServicios  
+Versión publicada: `v1.0.0`
+1. Descripción
+La aplicación organiza el registro y seguimiento de solicitudes de soporte técnico. Permite registrar una incidencia, consultar su referencia y revisar el estado de atención. También incluye una pantalla de servicios, información de contacto, un panel administrativo y una vista de datos de ejemplo obtenidos desde una API REST pública.
+El propósito del proyecto es aplicar conceptos de desarrollo móvil: navegación entre pantallas, formularios, modelos de datos, llamadas HTTP asíncronas, listas dinámicas y almacenamiento local.
+2. Problema y objetivo
+En un servicio técnico, la falta de un identificador de caso dificulta el seguimiento de las incidencias. SuarezNet propone un flujo sencillo para registrar los datos básicos, generar una referencia y consultar el estado.
+Objetivo general: desarrollar una aplicación móvil que permita registrar y dar seguimiento a solicitudes de soporte, integrando navegación, validación de formularios, consumo de API REST y persistencia local.
+Objetivos específicos
+Organizar la interfaz en pantallas con responsabilidades diferenciadas.
+Recoger los datos de una incidencia mediante un formulario.
+Identificar la solicitud mediante una referencia.
+Consultar y actualizar el estado de una solicitud en el panel administrativo.
+Consumir una API REST con operaciones asíncronas.
+Conservar solicitudes en almacenamiento local.
+Documentar la estructura, las tecnologías y las pruebas del proyecto.
+3. Funcionalidades
+Pantalla principal con accesos a las funciones.
+Formulario de solicitud de soporte técnico.
+Generación de una referencia de solicitud.
+Consulta de una solicitud por referencia.
+Panel de administración con estados como Pendiente, En proceso y Resuelta.
+Pantalla de servicios y pantalla de contacto.
+Listado dinámico de resultados de una API REST.
+Almacenamiento local de solicitudes con `SharedPreferences`.
+Compilación para Android y publicación del APK en GitHub Releases.
+4. Tecnologías
+Tecnología	Uso
+Flutter	Framework de interfaz multiplataforma.
+Dart	Lenguaje de programación de la aplicación.
+`http`	Solicitudes HTTP al servicio REST.
+`Future`, `async` y `await`	Gestión de operaciones asíncronas.
+JSON	Formato de los datos recibidos y serializados.
+`SharedPreferences`	Persistencia local de información sencilla.
+Git y GitHub	Control de versiones, documentación y publicación.
+5. Estructura del código
 ```text
 lib/
 ├── main.dart
@@ -74,139 +52,89 @@ lib/
 │   └── api_service.dart
 ├── screens/
 │   ├── home_screen.dart
+│   ├── services_screen.dart
 │   ├── support_form_screen.dart
 │   ├── consult_request_screen.dart
-│   ├── contact_screen.dart
-│   ├── services_screen.dart
 │   ├── admin_dashboard_screen.dart
+│   ├── contact_screen.dart
 │   └── api_requests_screen.dart
 ├── widgets/
 │   └── support_form_fields.dart
 └── request_storage.dart
-
 assets/
 └── suareznet.png
 ```
-
-La carpeta `models` contiene el modelo de datos de las solicitudes. La carpeta `services` gestiona el consumo de la API. La carpeta `screens` contiene las pantallas y `widgets` reúne componentes reutilizables. El archivo `request_storage.dart` gestiona el almacenamiento local.
-
-## 6. Consumo de la API REST
-
-Para demostrar la comunicación con un servicio externo se utiliza la API de prueba JSONPlaceholder.
-
-Endpoint utilizado:
-
+`main.dart`: inicializa la aplicación y su navegación.
+`models/support_request.dart`: representa una solicitud y contiene la conversión entre objetos y datos JSON.
+`services/api_service.dart`: concentra la comunicación con el servicio REST.
+`screens/`: contiene las pantallas de la aplicación.
+`widgets/support_form_fields.dart`: reutiliza componentes del formulario.
+`request_storage.dart`: gestiona el guardado y recuperación local de solicitudes.
+`assets/suareznet.png`: recurso gráfico de la marca.
+6. API REST
+La pantalla de datos externos consume el endpoint público:
 `https://jsonplaceholder.typicode.com/posts?_limit=10`
+Este servicio devuelve publicaciones ficticias de prueba. No son solicitudes reales de clientes y se utilizan para demostrar el consumo de una API REST.
+La llamada HTTP se procesa de forma asíncrona. La respuesta se interpreta como JSON y los elementos se presentan en una lista dinámica. El patrón asíncrono evita bloquear el hilo de interfaz mientras se espera la respuesta.
+Ejemplo conceptual del patrón usado en Dart:
+```dart
+final response = await http.get(uri);
 
-La aplicación realiza solicitudes HTTP asíncronas y procesa la respuesta en formato JSON. Los datos recibidos se convierten en objetos del modelo utilizado por la aplicación para mostrarlos en pantalla.
-
-La implementación contempla la gestión de errores y los estados de carga durante la consulta.
-
-Documentación de la API: https://jsonplaceholder.typicode.com/
-
-## 7. Modelo de datos
-
-El modelo `SupportRequest` representa la información de una solicitud de soporte técnico.
-
-Entre sus responsabilidades se encuentran:
-
-- Representar los datos de una solicitud.
-- Convertir información JSON en objetos mediante `fromJson`.
-- Convertir objetos a JSON mediante `toJson`, cuando corresponde.
-- Mantener una estructura de datos organizada y compatible con la seguridad de tipos de Dart.
-
-## 8. Almacenamiento local
-
-La aplicación utiliza `SharedPreferences` para conservar localmente las solicitudes registradas.
-
-Esto permite consultar las solicitudes y gestionar sus estados desde el panel de administración. La información se almacena en el dispositivo y no debe confundirse con una base de datos remota compartida entre varios usuarios.
-
-## 9. Validación y manejo de errores
-
-El formulario incorpora validaciones para evitar el registro de información incompleta. Además, la aplicación contempla mensajes de confirmación y manejo de excepciones durante el registro.
-
-En la pantalla de consultas a la API se muestran indicadores de carga, mensajes de error y una opción para volver a realizar la solicitud.
-
-## 10. Instalación y ejecución
-
-### Requisitos previos
-
-- Tener instalado Flutter y el SDK de Dart.
-- Disponer de Git.
-- Tener un editor compatible, como Visual Studio Code o Android Studio.
-- Contar con conexión a internet para consultar la API externa.
-
-### Clonar el repositorio
-
+if (response.statusCode == 200) {
+  final data = jsonDecode(response.body);
+  // Transformar los datos y mostrarlos en la interfaz.
+} else {
+  throw Exception('No fue posible cargar los datos');
+}
+```
+Este fragmento ilustra el patrón técnico; para verificar nombres, validaciones y tratamiento de errores exactos, se debe consultar el archivo `lib/services/api_service.dart` del repositorio.
+7. Modelo de datos y persistencia
+El modelo `SupportRequest` representa los datos de una solicitud, por ejemplo, la información del cliente, el servicio, el problema, la descripción, la referencia y el estado. La conversión JSON permite transformar datos entre representaciones cuando corresponda.
+`SharedPreferences` permite almacenar datos sencillos de forma local en el dispositivo. En este proyecto se utiliza para conservar solicitudes entre usos de la aplicación. Para demostrar completamente la persistencia no basta con que exista el código: debe registrarse una solicitud, cerrar y volver a abrir la aplicación y comprobar que la información sigue disponible.
+8. Instalación y ejecución
+Requisitos
+Flutter SDK instalado y configurado.
+Android SDK para compilar la versión Android.
+Git.
+Editor compatible, por ejemplo Visual Studio Code.
+Pasos
 ```bash
 git clone https://github.com/robsuarezes-del/TecnoServicios.git
 cd TecnoServicios
-```
-
-### Instalar las dependencias
-
-```bash
 flutter pub get
-```
-
-### Verificar el proyecto
-
-```bash
-flutter analyze
-```
-
-### Ejecutar la aplicación
-
-```bash
 flutter run
 ```
-
-Los comandos deben ejecutarse desde la carpeta raíz del proyecto, donde se encuentra `pubspec.yaml`.
-
-## 11. Control de versiones con Git y GitHub
-
-El código fuente se encuentra alojado en un repositorio público de GitHub.
-
+Para comprobar el estado del entorno:
+```bash
+flutter doctor
+```
+Para generar el APK de lanzamiento:
+```bash
+flutter build apk --release
+```
+El archivo generado se encuentra normalmente en:
+```text
+build/app/outputs/flutter-apk/app-release.apk
+```
+9. Pruebas y evidencias
+Las evidencias incluidas en el informe muestran la pantalla principal, el formulario, el registro de una solicitud, la consulta por referencia, el panel administrativo y los cambios de estado, así como la pantalla que lista resultados de la API.
+Durante una prueba sin conexión se observó que la vista no terminó de cargar. Esa observación documenta una incidencia de conectividad, pero no demuestra por sí sola que la aplicación presente un mensaje de error propio ni que el botón de reintento funcione. Esas dos condiciones deben comprobarse y documentarse por separado si forman parte de la evaluación.
+La persistencia debe verificarse cerrando y reabriendo la aplicación. Las pruebas de validación deben mostrar qué ocurre al dejar campos obligatorios vacíos o introducir datos inválidos.
+10. Investigación técnica adicional
+El proyecto aplica el patrón de consumo asíncrono de servicios REST en Flutter. Una solicitud HTTP devuelve una respuesta que debe verificarse antes de interpretar el cuerpo. La respuesta JSON se transforma en estructuras Dart y se presenta mediante componentes de interfaz. El uso de `async` y `await` facilita expresar la secuencia sin bloquear la interfaz.
+La persistencia local con `SharedPreferences` resulta adecuada para preferencias y datos sencillos. No sustituye a una base de datos relacional cuando se requieren consultas complejas, relaciones o grandes volúmenes de registros. Para una aplicación de producción que gestione solicitudes reales, se recomienda evaluar almacenamiento estructurado, sincronización con backend, autenticación y controles de acceso.
+Fuentes bibliográficas
+Flutter. (s. f.). Fetch data from the internet. https://docs.flutter.dev/cookbook/networking/fetch-data
+Dart. (s. f.). Asynchronous programming: futures, async, await. https://dart.dev/language/async
+Dart. (s. f.). JSON and serialization. https://docs.flutter.dev/data-and-backend/serialization/json
+Flutter packages. (s. f.). shared_preferences. https://pub.dev/packages/shared_preferences
+JSONPlaceholder. (s. f.). Guide. https://jsonplaceholder.typicode.com/guide/
+11. Repositorio, versión y colaboración
 Repositorio: https://github.com/robsuarezes-del/TecnoServicios
-
-Durante el desarrollo se utilizan commits para registrar los cambios realizados. Las ramas permiten trabajar en mejoras sin modificar directamente la rama principal `main`.
-
-Las mejoras se pueden presentar mediante Pull Requests para revisar los cambios antes de incorporarlos a la rama principal.
-
-## 12. Pruebas y evidencias
-
-Para documentar el funcionamiento del proyecto se recopilarán evidencias de las siguientes operaciones:
-
-1. Visualización del menú principal.
-2. Registro de una solicitud de soporte técnico.
-3. Generación y visualización del número de referencia.
-4. Consulta de una solicitud registrada.
-5. Actualización del estado desde el panel de administración.
-6. Consulta de información de la API REST.
-7. Persistencia de los datos después de cerrar y volver a abrir la aplicación.
-8. Manejo de estados de carga y errores.
-9. Historial de commits, ramas y Pull Requests.
-
-Las capturas y los resultados de las pruebas se incorporarán al informe de evidencias de la actividad.
-
-## 13. Investigación técnica adicional
-
-Esta sección se completará con la técnica adicional investigada e implementada para la actividad integradora. Se documentarán el problema que resuelve, la configuración necesaria, el fragmento de código explicado, las dificultades encontradas y al menos tres fuentes de consulta.
-
-## 14. Uso de inteligencia artificial
-
-Si se utilizaron herramientas de inteligencia artificial durante el desarrollo, se declarará su utilización de acuerdo con las instrucciones del docente, indicando las tareas en las que se emplearon y las modificaciones realizadas por el estudiante.
-
-## 15. Autoría
-
-**Proyecto:** SuarezNet — Aplicación de soporte técnico.
-
-**Estudiante:** Robinson Eduardo Suárez Luna.
-
-**Institución:** Universidad Tecnológica ECOTEC.
-
-**Tecnologías principales:** Flutter y Dart.
-
----
-
-Proyecto académico desarrollado como parte de la actividad integradora de programación para dispositivos móviles.
+Release `v1.0.0`: https://github.com/robsuarezes-del/TecnoServicios/releases/tag/v1.0.0
+Pull Request de documentación: consultar la pestaña Pull requests del repositorio.
+La actividad académica exige colaboración con dos compañeros, incluyendo issues, mejoras en ramas, Pull Requests, revisiones y commits. Este README no reemplaza esas acciones. Antes de entregar, se deben añadir los nombres y enlaces reales de los compañeros, los issues creados, los PR enviados y recibidos, las revisiones y las evidencias de commits. No se incluyen nombres ni enlaces ficticios.
+12. Declaración de uso de inteligencia artificial
+Se utilizaron herramientas de inteligencia artificial como apoyo para organizar ideas, mejorar la redacción técnica y preparar explicaciones de documentación. El autor debe revisar el contenido, comprobar que corresponde al código real y declarar el uso de estas herramientas conforme a las indicaciones del docente. La responsabilidad sobre el código, las pruebas y la entrega final corresponde al estudiante.
+13. Licencia y alcance
+Proyecto académico desarrollado con fines de aprendizaje. La API JSONPlaceholder proporciona datos de demostración; la aplicación no debe presentarse como un sistema de producción conectado a una plataforma real de atención al cliente sin implementar un backend, seguridad, autenticación y almacenamiento apro
